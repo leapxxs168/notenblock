@@ -9,7 +9,7 @@
  */
 'use strict';
 
-const CACHE_NAME = 'notenblock-v55';
+const CACHE_NAME = 'notenblock-v56';
 const DATEIEN = [
   './',
   './index.html',
